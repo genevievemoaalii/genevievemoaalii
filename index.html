@@ -196,8 +196,12 @@ section{padding:72px 0}
 .worked{padding:26px 0;border-top:1px solid var(--rule)}
 .worked .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:14px 36px}
 .worked .eyebrow{flex-basis:100%;margin:0}
-@media (min-width:821px){.worked .eyebrow{flex-basis:auto;margin-right:12px}}
-.worked span.brand{font-family:"Fraunces",Georgia,serif;font-size:clamp(20px,2.6vw,26px);font-weight:600;letter-spacing:-.01em;color:var(--ink-soft)}
+.worked .eyebrow{margin-bottom:4px}
+.worked .logos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:10px;flex-basis:100%}
+.worked .logo{background:#fff;border:1px solid var(--rule);border-radius:12px;height:76px;display:flex;align-items:center;justify-content:center;padding:12px 16px}
+.worked .logo img{max-width:100%;max-height:44px;object-fit:contain;display:block}
+.worked .logo.text{font-family:"Fraunces",Georgia,serif;font-size:17px;font-weight:600;color:#3A342F;text-align:center;line-height:1.15}
+@media (min-width:821px){.worked .logos{grid-template-columns:repeat(7,1fr)}}
 
 /* about */
 .about-in{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
@@ -376,17 +380,22 @@ footer{border-top:1px solid var(--rule);padding:30px 0 46px;color:var(--ink-fain
 <div class="worked" aria-label="Brands I've worked with">
   <div class="wrap">
     <p class="eyebrow">Brands I've worked with</p>
-    <span class="brand">Naked Nutrition</span>
-    <span class="brand">Hiya Health</span>
-    <span class="brand">Dr. Woof</span>
-    <span class="brand">Bucked Up</span>
-    <span class="brand">Ryze</span>
-    <span class="brand">Boogie Wipes</span>
-    <span class="brand">Olee</span>
-    <span class="brand">Shameless Snacks</span>
-    <span class="brand">Great Clips</span>
-    <span class="brand">OxiClean</span>
-    <span class="brand">Caruso's Farms</span>
+    <ul class="logos">
+      <li class="logo"><img src="logos/naked.webp" alt="Naked Nutrition" loading="lazy"></li>
+      <li class="logo"><img src="logos/hiya.webp" alt="Hiya" loading="lazy"></li>
+      <li class="logo"><img src="logos/drwoof.webp" alt="Dr. Woof Apparel" loading="lazy"></li>
+      <li class="logo"><img src="logos/ryze.webp" alt="Ryze" loading="lazy"></li>
+      <li class="logo"><img src="logos/boogie.webp" alt="Boogie Wipes" loading="lazy"></li>
+      <li class="logo"><img src="logos/greatclips.webp" alt="Great Clips" loading="lazy"></li>
+      <li class="logo"><img src="logos/oxiclean.webp" alt="OxiClean" loading="lazy"></li>
+      <li class="logo"><img src="logos/zep.webp" alt="Zep" loading="lazy"></li>
+      <li class="logo"><img src="logos/truskin.webp" alt="TruSkin" loading="lazy"></li>
+      <li class="logo"><img src="logos/buckedup.webp" alt="Bucked Up" loading="lazy"></li>
+      <li class="logo text">Ancient Nutrition</li>
+      <li class="logo text">Olee</li>
+      <li class="logo text">Shameless Snacks</li>
+      <li class="logo text">Caruso's Farms</li>
+    </ul>
   </div>
 </div>
 
